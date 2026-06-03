@@ -1,0 +1,53 @@
+{
+  "game": {
+    "exe_path": "",
+    "auto_launch": true,
+    "focus_delay_seconds": 3.0
+  },
+  "runtime": {
+    "camera_index": 0,
+    "camera_width": 640,
+    "camera_height": 360,
+    "camera_fps": 30,
+    "window_width": 960,
+    "window_height": 540,
+    "mirror_camera": true,
+    "threaded_camera": true,
+    "input_enabled": false,
+    "character": "Filia",
+    "show_landmarks": false,
+    "show_movement_guide": true,
+    "deadzone": 0.13,
+    "gesture_cooldown_seconds": 0.3,
+    "dynamic_window_frames": 12,
+    "process_every_n_frames": 2,
+    "max_num_hands": 2,
+    "model_complexity": 0,
+    "min_detection_confidence": 0.6,
+    "min_tracking_confidence": 0.6,
+    "swap_handedness_when_mirrored": true,
+    "ui_mode": "compact",
+    "async_inference": true,
+    "inference_width": 320,
+    "inference_height": 180,
+    "enable_pause_gesture": false,
+    "two_hand_hold_seconds": 0.35,
+    "pause_hold_seconds": 1.2
+  },
+  "keys": {
+    "up": "up",
+    "down": "down",
+    "left": "left",
+    "right": "right",
+    "lp": "a",
+    "mp": "s",
+    "hp": "d",
+    "lk": "z",
+    "mk": "x",
+    "hk": "c",
+    "macro1": "v",
+    "macro2": "g",
+    "start": "enter",
+    "select": "f"
+  }
+}

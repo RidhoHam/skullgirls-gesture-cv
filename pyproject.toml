@@ -1,0 +1,8 @@
+[project]
+name = "skullgirls-gesture-cv"
+version = "0.1.0"
+description = "Skullgirls 2nd Encore PC gesture controller using Python, OpenCV, and MediaPipe hand landmarks."
+requires-python = ">=3.11,<3.13"
+
+[tool.ruff]
+line-length = 100
